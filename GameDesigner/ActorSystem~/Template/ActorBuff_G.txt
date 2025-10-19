@@ -1,0 +1,6 @@
+using ActorSystem;
+
+public partial class ACTOR_BUFF_NAME : BuffBase<ACTOR_NAME>
+{
+    // 编写演员Buff-(客户端/服务器)通用部分
+}

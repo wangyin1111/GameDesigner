@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HttpFileServer", "HttpFileServer.csproj", "{ABAF1973-5957-4B45-BD42-446C7D34FB17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameDesignerCore", "..\..\..\..\..\..\GameDesigner\GameDesignerCore.csproj", "{80C9A390-0C0C-9502-D62F-BC18B881E0EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ABAF1973-5957-4B45-BD42-446C7D34FB17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABAF1973-5957-4B45-BD42-446C7D34FB17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABAF1973-5957-4B45-BD42-446C7D34FB17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABAF1973-5957-4B45-BD42-446C7D34FB17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80C9A390-0C0C-9502-D62F-BC18B881E0EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80C9A390-0C0C-9502-D62F-BC18B881E0EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80C9A390-0C0C-9502-D62F-BC18B881E0EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80C9A390-0C0C-9502-D62F-BC18B881E0EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A9BE38CA-FD4B-4DA2-A547-68058BF1A2F8}
+	EndGlobalSection
+EndGlobal

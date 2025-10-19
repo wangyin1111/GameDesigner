@@ -1,0 +1,21 @@
+#if SERVER
+using ActorSystem;
+using Net.Common;
+using Net.Share;
+
+public partial class ACTORBASE_NAME
+{
+    // 编写演员基类-服务器部分
+	
+	public override void AddOperation(in Operation operation)
+	{
+		currOpers.Add(operation);
+	}
+
+	public override void OnDestroy()
+	{
+		// 当销毁时同步给客户端
+		currOpers.Add(new Operation(OperCommand.Destroy, Identity));
+	}
+}
+#endif

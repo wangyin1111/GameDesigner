@@ -1,0 +1,31 @@
+#if !SERVER
+using UnityEngine;
+using Net.Share;
+using Net.UnityComponent;
+
+public class ACTOR_MONO_SCENE_NAME : NetworkSceneManager
+{
+    public ACTOR_SCENE_NAME Scene;
+
+    public override void Start()
+	{
+		base.Start();
+		//var assetText = Global.Resources.LoadAsset<TextAsset>("Assets/Arts/MapData/World.bytes");
+		//var mapData = Net.SceneUtility.MapData.ReadData(assetText.text);
+		//var data = mapData.aoiData;
+        Scene = new ACTOR_SCENE_NAME();
+		//Scene.Init(data); //初始化九宫格和导航寻路
+    }
+
+    public override void Update()
+	{
+		base.Update();
+		Scene.FixedUpdate();
+	}
+
+	protected override void OperationSyncHandler(in OperationList list)
+	{
+		Scene.Dispatch(list);
+	}
+}
+#endif

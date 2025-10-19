@@ -1,0 +1,8 @@
+using ActorSystem;
+
+public partial class ACTORBASE_NAME : ActorBase<ACTOR_NAME, ACTOR_PROPERTY_NAME, ACTOR_SKILL_NAME, ACTOR_BUFF_NAME>
+{
+    // 编写演员基类-(客户端/服务器)通用部分
+    
+    public new ACTOR_SCENE_NAME Scene => Entity.World as ACTOR_SCENE_NAME;
+}

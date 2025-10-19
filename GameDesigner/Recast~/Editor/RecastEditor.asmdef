@@ -1,0 +1,17 @@
+{
+    "name": "RecastEditor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f263169dea78d2249ba035c363b9cb8e",
+        "GUID:ff9178cbe843d544bb23763b8a0bce49"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

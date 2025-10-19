@@ -1,0 +1,7 @@
+/// <summary>
+/// 资源更新管理器
+/// </summary>
+public class AssetUpdateManager : GameCore.AssetUpdateManager
+{
+	//扩展你的资源更新管理器
+}

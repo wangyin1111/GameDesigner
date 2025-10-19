@@ -1,0 +1,39 @@
+#if !SERVER
+using ActorSystem;
+using Net.Common;
+using Net.Share;
+
+public partial class ACTORBASE_NAME
+{
+    // 编写演员基类-客户端部分
+	
+	[OperCmd(OperCommand.EnterArea)]
+	public virtual void EnterArea(in Operation opt)
+	{
+		// 当进入感兴趣(AOI)区域时处理
+	}
+
+	[OperCmd(OperCommand.ExitArea)]
+	public virtual void ExitArea(in Operation opt)
+	{
+		// 当退出感兴趣(AOI)区域时处理
+		//#if !SERVER
+		//        Global.Pool.UnSpawn(View);
+		//#endif
+	}
+
+	[OperCmd(OperCommand.SyncPosition)]
+	public virtual void SyncPosition(in Operation opt)
+	{
+		// 当同步位置时处理
+		transform.SetPositionAndRotation(opt.position, opt.rotation);
+	}
+
+	[OperCmd(OperCommand.Destroy)]
+	public virtual void SyncDestroy(in Operation opt)
+	{
+		// 当移除Actor处理
+		Scene.RemoveActor(this);
+	}
+}
+#endif

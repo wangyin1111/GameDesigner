@@ -1,0 +1,7 @@
+using ActorSystem;
+
+public partial class ACTOR_SKILL_NAME : SkillBase<ACTOR_NAME, ACTOR_BUFF_NAME>
+{
+    // 编写演员技能-(客户端/服务器)通用部分
+	
+}

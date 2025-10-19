@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "ExampleServer": {
+      "commandName": "Project",
+      "commandLineArgs": "Example1",
+      "nativeDebugging": false
+    }
+  }
+}

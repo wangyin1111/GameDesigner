@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 693cb9a00c887ac409ede9f489f1df83, type: 3}
+  m_Name: AssetBundleBuilder
+  m_EditorClassIdentifier: 
+  config: {fileID: 11400000, guid: 17b19115f7bf2124083769804256082d, type: 2}
+  autoIncrement: 0
+  outputPath: AssetBundles/
+  clearFolders: 1
+  copyToStreamingAssets: 0
+  incrementalPackaging: 0
+  options: 256
+  packageFormat: 
+  singlePackageSize: 20971520
+  Packages:
+  - name: Arts
+    enable: 1
+    needing: 1
+    encrypt: 0
+    encryptJson: 0
+    compressionJson: 0
+    type: 4
+    paths:
+    - {fileID: 102900000, guid: c2d65b269d5887c409c05ecc3e080522, type: 3}
+    filter: 4096
+    filters: []
+  tablePath: Assets/Samples/GameDesigner/Example/GameDemo/Arts/Table
+  tableScriptPath: Assets/Samples/GameDesigner/Example/GameDemo/Scripts/Data/Config
+  tableScriptPathEx: Assets/Samples/GameDesigner/Example/GameDemo/Scripts/Data/ConfigEx
+  hotfixPath: Assets/Samples/GameDesigner/Example/GameDemo/Arts/Hotfix
+  displaySleep: 10
+  AOTMetaAssemblyNames:
+  - mscorlib.dll
+  - System.dll
+  - System.Core.dll
+  - UniTask.dll
+  MainAssemblyName: Hotfix.dll
+  copyPdb: 1

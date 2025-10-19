@@ -1,0 +1,9 @@
+#if SERVER
+using ActorSystem;
+
+public partial class ACTOR_SCENE_NAME
+{
+    // 编写演员场景-服务器部分
+	
+}
+#endif

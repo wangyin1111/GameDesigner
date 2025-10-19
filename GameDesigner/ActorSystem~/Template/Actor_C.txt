@@ -1,0 +1,45 @@
+#if !SERVER
+using ActorSystem;
+using Net.Client;
+using Net.Common;
+using Net.Component;
+using Net.Helper;
+using Net.Share;
+using UnityEngine;
+
+public partial class ACTOR_NAME
+{
+    // 编写演员-客户端部分
+    
+	public override void EnterArea(in Operation opt)
+	{
+		//if (View == null) //如果视图为空, 说明是第一次进来, 需要实例化视图, 然后设置启用
+		//{
+		//    View = Global.Pool.Spawn<ActorView>("加载预制体路径");
+		//    View.Actor = this;
+		//    Property = SerializeHelper.ByteDeserialize<MyProperty>(opt.buffer); //如果有属性同步, 可以设置上
+		//}
+		//View.gameObject.SetActive(true);
+		//View.transform.SetPositionAndRotation(opt.position, opt.rotation);
+		//transform.SetPositionAndRotation(opt.position, opt.rotation);
+	}
+
+	public override void OnUpdate()
+	{
+		base.OnUpdate();
+		//if (IsLocalPlayer) // 如果是本机玩家, 则可以发起位置同步
+		//{
+		//    if (transform.Position == (Net.Vector3)View.transform.position && transform.Rotation == (Net.Quaternion)View.transform.rotation)
+		//        return;
+		//    transform.Position = View.transform.position;
+		//    transform.Rotation = View.transform.rotation;
+		//    ClientBase.Instance.AddOperation(new Operation(OperCommand.SyncPosition, Identity, View.transform.position, View.transform.rotation)); //发起位置同步, 在其他客户端的Actor收到
+		//}
+		//else //如果是其他Actor, 则进行插值同步
+		//{
+		//    View.transform.position = Vector3.Lerp(View.transform.position, transform.Position, 0.5f);
+		//    View.transform.rotation = Quaternion.Lerp(View.transform.rotation, transform.Rotation, 0.5f);
+		//}
+	}
+}
+#endif

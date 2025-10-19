@@ -1,0 +1,7 @@
+using ActorSystem;
+
+public partial class ACTOR_SCENE_NAME : Scene<ACTORBASE_NAME>
+{
+    // 编写演员场景-(客户端/服务器)通用部分
+	
+}

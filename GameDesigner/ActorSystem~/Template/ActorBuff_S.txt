@@ -1,0 +1,9 @@
+#if SERVER
+using ActorSystem;
+
+public partial class ACTOR_BUFF_NAME
+{
+    // 编写演员Buff-服务器部分
+	
+}
+#endif

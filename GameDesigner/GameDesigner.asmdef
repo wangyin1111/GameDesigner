@@ -1,0 +1,20 @@
+{
+    "name": "GameDesignerInUnity",
+    "rootNamespace": "",
+    "references": [
+        "GUID:0d5a0581c9a7e134a8d8a06b353890a8"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [
+        "dnlib.dll",
+        "WebSocket4Net.dll",
+        "SuperSocket.ClientEngine.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

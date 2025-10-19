@@ -1,0 +1,17 @@
+{
+    "name": "SceneUtility",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f263169dea78d2249ba035c363b9cb8e",
+        "GUID:0011b4b4f0156d24fa13f263342cd520"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

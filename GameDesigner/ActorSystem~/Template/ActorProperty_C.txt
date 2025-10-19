@@ -1,0 +1,9 @@
+#if !SERVER
+using ActorSystem;
+
+public partial class ACTOR_PROPERTY_NAME
+{
+    // 编写演员属性-客户端部分
+	
+}
+#endif
